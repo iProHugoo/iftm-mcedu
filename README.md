@@ -1,25 +1,29 @@
-<h1 align="center">MCEdu </h1>
+# MCEdu
 
-:construction: Projeto em Desenvolvimento!
+> Proposta de aplicativo educacional para professores e alunos usarem em sala de aula.
 
-## - Descrição do Aplicativo
+| | |
+|---|---|
+| **Origem** | Faculdade (IFTM), trabalho de disciplina em grupo |
+| **Situação** | Só a proposta (2022): o código não está neste repositório |
+| **Tecnologias** | JavaScript · React Native · Kotlin · MySQL (planejadas) |
 
-Este projeto vem para contemplar a criação de um aplicativo educacional que tem como objetivo ser utilizado como ferramenta pedagógica entre o professor e o aluno em sala de aula.
+## Sobre o projeto
 
-## - Ferramentas e Tecnologias
+O MCEdu foi pensado como uma ferramenta pedagógica entre o professor e o aluno: um aplicativo de celular para apoiar as atividades dentro da sala de aula.
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"></img>
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"></img>
-<img src="https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white"></img>
-<img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white"></img>
-<img src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white"></img>
-<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></img>
+Este repositório registra a ideia e quem participou. Não há aplicativo para instalar nem código para rodar.
 
-## - Autores
-<table>
-  <tr>
-    <td align="center"><a href="https://github.com/andreevilela"><img src="https://avatars.githubusercontent.com/u/54727503?v=4" width="100px;" alt=""/><br /><sub><b>André Vilela</b></sub></a></td>
-    <td align="center"><a href="https://github.com/iProHugoo"><img src="https://avatars.githubusercontent.com/u/64913233?v=4" width="100px;" alt=""/><br /><sub><b>Hugo Coelho</b></sub></a></td>
-    <td align="center"><a href="https://github.com/acNataliaFreitas"><img src="https://avatars.githubusercontent.com/u/64984488?v=4" width="100px;" alt=""/><br /><sub><b>Natália Freitas</b></sub></a></td>
-  </tr>
-</table>
+## Tecnologias planejadas
+
+| Tecnologia | Para que serviria |
+|---|---|
+| JavaScript e React Native | Aplicativo de celular |
+| Kotlin | Partes próprias do Android |
+| MySQL | Banco de dados |
+
+## Autores
+
+- [André Vilela](https://github.com/andreevilela)
+- [Hugo Coelho](https://github.com/iProHugoo)
+- [Natália Freitas](https://github.com/acNataliaFreitas)
